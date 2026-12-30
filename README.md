@@ -14,9 +14,24 @@ This work highlights the practical application of data structures, hashing, coll
 
 
 
+## **Technologies Used**
+
+<p align="center">
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/c757b903-8715-46a9-84e2-cc1b9487ddb2" />
+<img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/d05337cd-6445-4eaf-adf4-afa7e5093536" />
+<img width="200" height="112" alt="image" src="https://github.com/user-attachments/assets/86ed9390-0db5-4536-acc9-2684acfc5ac0" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b0c4943d-f8d3-4572-a6d6-f3206d63a338" />
+</p>
+
+
+
 ## **Dictionary Abstract Data (ADT)**
 
+<p align="center">
 <img width="508" height="340" alt="image" src="https://github.com/user-attachments/assets/182ef634-0fd4-4920-9cde-f20b74bcaf7d" />
+</p>
+
+
 
 A Dictionary (also called a Map, Associative Array, or Symbol Table) is an abstract data type that stores key-value pairs and supports efficient operations such as:
 Insert (add a key-value pair)
