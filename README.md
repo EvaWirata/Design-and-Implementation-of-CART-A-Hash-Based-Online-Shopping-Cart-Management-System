@@ -23,7 +23,6 @@ Insert (add a key-value pair)
 Search/Lookup (find the value associated with a given key)
 Delete (remove a key-value pair)
 Update (change the value for an existing key)
-<img width="4233" height="460" alt="image" src="https://github.com/user-attachments/assets/0d56bc5b-ccf4-4594-a439-51624238442e" />
 
 
 
